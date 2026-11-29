@@ -184,3 +184,10 @@ Laatst bijgewerkt: 17 oktober 2026. Alles hieronder is gecontroleerd en in orde.
 - Thema 'Oudhloft - feestdagen (verzending €50)' (210246795604) is nu LIVE (door gebruiker gepubliceerd). Oud thema 205927973204 bewaard. Verzending €50 overal doorgevoerd en gecontroleerd.
 - Kookset: voorraad bewust op 0 laten (gebruiker).
 - Judge.me: 'Schrijf de eerste review' bij producten zonder review; store reviews uitgezet advies (0 winkelreviews); Testimonials Carousel toegevoegd op productpagina door gebruiker. Morgen/1 dec: olijfolie-set naar €109,95 + doorstreep weg + Black Friday-zin weg; Etsy sets 1 per dag.
+
+## 29 nov (avond): Meta-campagne via Zeely gestart
+- Meta-account gekoppeld aan Zeely (bedrijf "Shopify: hpsf4ki0…", pagina Oudhloft, advertentieaccount 648537859257046).
+- Betaalde campagne "Kerst olijfhout voor twee": Active, €70 totaal (7 dagen x €10), 4 ads, link naar de olijfhouten cadeauset (€79,95).
+- Te checken: dat geen van de 4 ads de oude prijs €89,99 heeft en dat de doelgroep NL+BE is (niet United States).
+- Gratis (organische) Instagram-posts ingepland: ma 30 nov en vr 4 dec, 12:00, met Nederlandse tekst.
+- Evaluatie rond 2-3 dec: vertoningen, klikken, kosten per klik. Daarna eventueel een aparte walnoot-campagne.
