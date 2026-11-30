@@ -200,3 +200,5 @@ Laatst bijgewerkt: 17 oktober 2026. Alles hieronder is gecontroleerd en in orde.
   - Advies: ads uit voor vijzel, boekenstandaard en walnoten kom 15 cm. Walnoten bord en saladeset krijgen veel kliks maar geen verkoop, dus prijs, verzendkosten en eerste foto checken.
   - Borrelset 5 vakken heeft 0 voorraad in Shopify; checken op Etsy.
   - Ads laten lopen tot ~20 dec, rond 27 dec terug naar $3/dag.
+- Besluit 30 nov: alleen vijzel, boekenstandaard en walnoten kom 15 cm uit. Walnoten bord en saladeset: op 7 dec opnieuw bekijken; nog 0 verkopen, dan ook uit.
+- Regel voor later: meer dan $5 uitgegeven en 0 bestellingen betekent advertentie uit.
