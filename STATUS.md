@@ -191,3 +191,12 @@ Laatst bijgewerkt: 17 oktober 2026. Alles hieronder is gecontroleerd en in orde.
 - Te checken: dat geen van de 4 ads de oude prijs €89,99 heeft en dat de doelgroep NL+BE is (niet United States).
 - Gratis (organische) Instagram-posts ingepland: ma 30 nov en vr 4 dec, 12:00, met Nederlandse tekst.
 - Evaluatie rond 2-3 dec: vertoningen, klikken, kosten per klik. Daarna eventueel een aparte walnoot-campagne.
+
+## 30 nov: Etsy-statistieken november
+- 716 bezoeken, 6 bestellingen, €294,25 omzet, 0,8% conversie. Bezoek per dag gestegen van ~12 naar ~45-50. 14 verlaten winkelwagens (~€734).
+- Bronnen: Etsy Ads 215, Etsy marketing/SEO 185, Etsy app 136, Etsy zoeken 71, direct 52, social 11.
+- Etsy Ads (31 okt-30 nov): $102,13 uitgegeven, 5 bestellingen, $306,90 omzet, ROAS 3.
+  - Winnaars: lange serveerplank 61 cm (ROAS 26), jeneverhouten schaal 19 cm (ROAS 6,7).
+  - Advies: ads uit voor vijzel, boekenstandaard en walnoten kom 15 cm. Walnoten bord en saladeset krijgen veel kliks maar geen verkoop, dus prijs, verzendkosten en eerste foto checken.
+  - Borrelset 5 vakken heeft 0 voorraad in Shopify; checken op Etsy.
+  - Ads laten lopen tot ~20 dec, rond 27 dec terug naar $3/dag.
