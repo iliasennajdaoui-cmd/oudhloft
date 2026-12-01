@@ -205,3 +205,8 @@ Laatst bijgewerkt: 17 oktober 2026. Alles hieronder is gecontroleerd en in orde.
 
 ## 1 dec: Black Friday olijfolie-set beëindigd
 - Olijfolie-set (16027075576148): prijs €109,95, doorgestreepte prijs verwijderd, Black Friday-zin uit de beschrijving gehaald.
+
+## 1 dec: Zeely-abonnement
+- Growth, maandelijks: intro-actie €20 voor 4 weken, verlengt automatisch op 13 dec 2026 voor $79,95 per maand.
+- Gebruiker wil opzeggen vóór de verlenging (advies: uiterlijk 11 dec, via Profiel > Manage subscription > Cancel). Meta-campagne blijft lopen via het eigen Meta-account.
+- Geen Booster of extra credits kopen.
