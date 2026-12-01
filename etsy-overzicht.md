@@ -59,3 +59,20 @@ CHECK rond 15 dec: Etsy Statistieken > listing > Zoektermen. Komen de nieuwe woo
 
 ## Nieuwe cadeausets voor Etsy (26 nov, teksten in etsy/Oudhloft-Etsy-cadeausets.pdf)
 1 per dag plaatsen: Diner voor twee (Etsy €149,95), Drie kommen (€74,95), Olijfhout-set (€69,95), Ontbijt voor één (€59,95). Voorraad Etsy nooit hoger dan echte voorraad (soepkommen/walnoten kom gedeeld).
+
+## Vergelijking Etsy en webshop (1 dec 2026, op basis van geplakte Etsy-lijst, pagina 1)
+### Etsy-voorraad hoger dan webshop (aanpassen, anders risico op verkopen wat er niet is)
+- Serveertang walnoot: Etsy 3, webshop 0 (deactiveren of op 0)
+- Borrelset 5 vakken: Etsy 1, webshop 0
+- Brunch-set: Etsy 4, webshop 1
+- Live edge / boomstamplank: Etsy 5, webshop 1
+- Lange serveerplank 61 cm: Etsy 5, webshop 2
+- Walnoten bord ondiep: Etsy 5, webshop 3
+- Saladeset: Etsy 5, webshop 3
+- Organische schaal olijfhout 28 cm: Etsy 5, webshop 4
+- Kop walnoot: Etsy 3, webshop 2
+- Langwerpige schaal 44 cm: Etsy 3, webshop 2
+- Honinglepels: Etsy 19, webshop 15
+### In de webshop, niet in de geplakte Etsy-lijst
+- Cadeauset Walnoot voor twee (€94,95), Cadeauset Olijfhout 2 ovale + organische (€57,95), Cadeauset Olijfhout dienblad + ovale + organische (€62,95), Borrelset walnoot (€37,95), Ontbijtset walnoot (check: Etsy-ontbijtset noemt ook een plankje), sets 2 borden / 2 soepkommen / 4 borden, serveerplank walnoot lang handvat, ronde serveerplank walnoot 25 cm, dienbladen golvende rand (olijf/jenever), ovale schaal olijfhout, ronde schaal jenever 27 cm, bord walnoot breed, grote pollepel 42 cm, soeplepel amandel, serveerschaal 5 vakken los.
+- Pagina 2 van Etsy nog niet gezien (mes, lepel walnoot, serveerplank jenever, bord jenever, kookset, bijzettafel, ziricote stonden in okt op Etsy).
