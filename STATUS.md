@@ -210,3 +210,7 @@ Laatst bijgewerkt: 17 oktober 2026. Alles hieronder is gecontroleerd en in orde.
 - Growth, maandelijks: intro-actie €20 voor 4 weken, verlengt automatisch op 13 dec 2026 voor $79,95 per maand.
 - Gebruiker wil opzeggen vóór de verlenging (advies: uiterlijk 11 dec, via Profiel > Manage subscription > Cancel). Meta-campagne blijft lopen via het eigen Meta-account.
 - Geen Booster of extra credits kopen.
+- 1 dec: tweede Meta-campagne "Olijfhout-set cadeau 2" gestart: €50 (5 dagen x €10), NL+BE 25-60, 1 ad (WhatsApp-stijl), link naar cadeauset-olijfhout-schaal-kommetje-en-lepel-van-walnoothout (€46,95).
+- Eerste poging "Olijfhout-set cadeau" had de verkeerde link (Zeely-suggestie, olijfhout voor twee) en een lege doelgroep: in Ads Manager uitgezet, €0 uitgegeven. Draft "giftset olijfhout-set" kan weg.
+- Let op in Zeely: bij de link de suggestie niet aanklikken, want die neemt de oude link over.
+- Open vraag: de lepel in deze set lijkt licht hout op de foto, maar de titel zegt walnoot. Checken.
