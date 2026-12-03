@@ -76,3 +76,11 @@ CHECK rond 15 dec: Etsy Statistieken > listing > Zoektermen. Komen de nieuwe woo
 ### In de webshop, niet in de geplakte Etsy-lijst
 - Cadeauset Walnoot voor twee (€94,95), Cadeauset Olijfhout 2 ovale + organische (€57,95), Cadeauset Olijfhout dienblad + ovale + organische (€62,95), Borrelset walnoot (€37,95), Ontbijtset walnoot (check: Etsy-ontbijtset noemt ook een plankje), sets 2 borden / 2 soepkommen / 4 borden, serveerplank walnoot lang handvat, ronde serveerplank walnoot 25 cm, dienbladen golvende rand (olijf/jenever), ovale schaal olijfhout, ronde schaal jenever 27 cm, bord walnoot breed, grote pollepel 42 cm, soeplepel amandel, serveerschaal 5 vakken los.
 - Pagina 2 van Etsy nog niet gezien (mes, lepel walnoot, serveerplank jenever, bord jenever, kookset, bijzettafel, ziricote stonden in okt op Etsy).
+
+## 3 dec: Etsy-acties
+- Sale "GRATIS": gratis binnenlandse verzending (NL), 3 dec 2026 t/m 2 jan 2027, 10 listings (de Gift Sets-sectie, plus olijfhout voor twee en de set van 5 kommen). Daarna opnieuw aanmaken (max 30 dagen).
+  - Walnoot voor twee toevoegen zodra die op Etsy staat. Borrelset 5 vakken op inactief zetten (uitverkocht).
+  - Saladeset en ontbijt voor één eruit halen als hun prijs onder €50 gaat.
+- Aanbieding voor favoriete items: 10% (vanaf 3 dec). Verder actief: verlaten winkelwagens 10%, bedankje 5%.
+- Etsy 27 nov-3 dec: 281 bezoeken, 0 bestellingen, 7 verlaten winkelwagens (€333). Etsy-zoeken 38 bezoeken in 7 dagen (in nov 71 in de hele maand), dus de zoekwoorden lijken te werken.
+- Prijsvoorstel (webshopprijs + ~12%), nog door te voeren: diner €113,95, set 5 kommen €109,95, tafelset €85,95, drie kommen €55,95, saladeset €46,95, ontbijt voor één €43,95, brunch €37,95, fruitschaal €45,95, saladeschaal 19 cm €29,95, lange plank 61 cm €20,95, boomstamplank €28,95, organische schaal €22,95, kom walnoot 15 cm €22,95, soepkom €16,95, vijzel €19,95.
