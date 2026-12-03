@@ -214,3 +214,10 @@ Laatst bijgewerkt: 17 oktober 2026. Alles hieronder is gecontroleerd en in orde.
 - Eerste poging "Olijfhout-set cadeau" had de verkeerde link (Zeely-suggestie, olijfhout voor twee) en een lege doelgroep: in Ads Manager uitgezet, €0 uitgegeven. Draft "giftset olijfhout-set" kan weg.
 - Let op in Zeely: bij de link de suggestie niet aanklikken, want die neemt de oude link over.
 - Open vraag: de lepel in deze set lijkt licht hout op de foto, maar de titel zegt walnoot. Checken.
+
+## 3 dec
+- Meta: alle campagnes stonden op "Fout bij betaling" (prepaid tegoed op sinds 2 dec). €50 bijgezet via Mastercard ····3059 (Visa ····7068 mislukt). Advies: nog ~€50 bijzetten voor beide campagnes en verificatie bij Meta starten.
+- Etsy: sale "GRATIS" (gratis verzending NL) tot 2 jan, aanbieding favorieten 10%, volledige vergelijking Etsy en webshop in etsy-overzicht.md. Listing-tekst Walnoot voor twee: etsy/walnoot-voor-twee-etsy.md.
+- Niimbot M3: Oudhloft-sticker 50x30 gemaakt (drukwerk/niimbot-sticker-50x30-oudhloft-vet.png, vette letters, dichtheid 5). Werkt goed. Beldia 50x30 en 50x70 printbestanden ook in drukwerk/.
+- Later: onderhoudssticker 50x30, achteretiket olijfolie (verplichte info), THT/partij-sticker.
+- Open: ontbijtset walnoot op Etsy noemt een plankje, webshop niet. Checken.
