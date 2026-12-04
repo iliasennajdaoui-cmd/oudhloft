@@ -225,3 +225,4 @@ Laatst bijgewerkt: 17 oktober 2026. Alles hieronder is gecontroleerd en in orde.
 ## 4 dec
 - Meta-advertenties lopen weer (FB/IG-bezoekers sinds 3 dec). Tegoed bijgezet en Meta-verificatie gedaan.
 - Geen nieuwe webshop-bestellingen sinds 30 nov (#1004).
+- Beldia-etiket 50x80 op gouden Niimbot-rol (BS50*80) geprint, ziet er goed uit (drukwerk/niimbot-etiket-50x80-beldia-scherp.png). Nog nodig: achteretiket met verplichte info.
