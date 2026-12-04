@@ -226,3 +226,4 @@ Laatst bijgewerkt: 17 oktober 2026. Alles hieronder is gecontroleerd en in orde.
 - Meta-advertenties lopen weer (FB/IG-bezoekers sinds 3 dec). Tegoed bijgezet en Meta-verificatie gedaan.
 - Geen nieuwe webshop-bestellingen sinds 30 nov (#1004).
 - Beldia-etiket 50x80 op gouden Niimbot-rol (BS50*80) geprint, ziet er goed uit (drukwerk/niimbot-etiket-50x80-beldia-scherp.png). Nog nodig: achteretiket met verplichte info.
+- Judge.me: review-verzoeken staan aan (NL na 10 dagen, internationaal na 14 dagen, geen herinneringen). Handmatig verzoek voor #1004 ingepland op 4 dec. Advies: NL naar 5 dagen + 1 herinnering, e-mailtemplate met logo, QR-code voor kaartje in pakket.
