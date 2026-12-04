@@ -221,3 +221,7 @@ Laatst bijgewerkt: 17 oktober 2026. Alles hieronder is gecontroleerd en in orde.
 - Niimbot M3: Oudhloft-sticker 50x30 gemaakt (drukwerk/niimbot-sticker-50x30-oudhloft-vet.png, vette letters, dichtheid 5). Werkt goed. Beldia 50x30 en 50x70 printbestanden ook in drukwerk/.
 - Later: onderhoudssticker 50x30, achteretiket olijfolie (verplichte info), THT/partij-sticker.
 - Open: ontbijtset walnoot op Etsy noemt een plankje, webshop niet. Checken.
+
+## 4 dec
+- Meta-advertenties lopen weer (FB/IG-bezoekers sinds 3 dec). Tegoed bijgezet en Meta-verificatie gedaan.
+- Geen nieuwe webshop-bestellingen sinds 30 nov (#1004).
