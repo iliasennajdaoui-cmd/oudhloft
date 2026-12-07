@@ -227,3 +227,8 @@ Laatst bijgewerkt: 17 oktober 2026. Alles hieronder is gecontroleerd en in orde.
 - Geen nieuwe webshop-bestellingen sinds 30 nov (#1004).
 - Beldia-etiket 50x80 op gouden Niimbot-rol (BS50*80) geprint, ziet er goed uit (drukwerk/niimbot-etiket-50x80-beldia-scherp.png). Nog nodig: achteretiket met verplichte info.
 - Judge.me: review-verzoeken staan aan (NL na 10 dagen, internationaal na 14 dagen, geen herinneringen). Handmatig verzoek voor #1004 ingepland op 4 dec. Advies: NL naar 5 dagen + 1 herinnering, e-mailtemplate met logo, QR-code voor kaartje in pakket.
+
+## 7 dec: besluit Meta stoppen
+- Meta-campagnes stonden sinds 5 dec weer op "Fout bij betaling": automatisch opwaarderen van Mastercard ····3059 mislukt, saldo €0.
+- Totaal ~€70 Meta + €20 Zeely sinds 29 nov. Opbrengst: ~1.300 bereik, ~45 bezoekers via FB/IG, 1 winkelwagen, 0 verkopen. Etsy Ads werkt beter (nov: $102, 5 verkopen).
+- Besluit: Meta-advertenties stoppen tot na de feestdagen, automatisch opwaarderen uitzetten, Zeely opzeggen vóór 10 dec. Gratis Instagram-posts mogen doorgaan. In januari eventueel opnieuw, met plan en meer reviews.
