@@ -84,3 +84,8 @@ CHECK rond 15 dec: Etsy Statistieken > listing > Zoektermen. Komen de nieuwe woo
 - Aanbieding voor favoriete items: 10% (vanaf 3 dec). Verder actief: verlaten winkelwagens 10%, bedankje 5%.
 - Etsy 27 nov-3 dec: 281 bezoeken, 0 bestellingen, 7 verlaten winkelwagens (€333). Etsy-zoeken 38 bezoeken in 7 dagen (in nov 71 in de hele maand), dus de zoekwoorden lijken te werken.
 - Prijsvoorstel (webshopprijs + ~12%), nog door te voeren: diner €113,95, set 5 kommen €109,95, tafelset €85,95, drie kommen €55,95, saladeset €46,95, ontbijt voor één €43,95, brunch €37,95, fruitschaal €45,95, saladeschaal 19 cm €29,95, lange plank 61 cm €20,95, boomstamplank €28,95, organische schaal €22,95, kom walnoot 15 cm €22,95, soepkom €16,95, vijzel €19,95.
+
+## 7 dec: Etsy-instellingen
+- Productiepartner toegevoegd: Othman, houtbewerker, Tangier, Morocco. Zichtbaar voor kopers. Rol eigenaar: idee, samen met zelfstandige ontwerpers uitwerken. Rol partner: voltooid product, Oudhloft doet branding en verpakking.
+- Nog doen: Othman koppelen aan alle listings, cadeaubericht aanzetten, retour 30 dagen, kommen olijfhout samenvoegen (13 cm voet/plat + 17 cm in één listing, hoogte van de 17 cm nog invullen), NL-vertaling toevoegen, oude 13 cm-listing deactiveren.
+- Concurrent HandmadeOlivenholz (DE): €19,90 kom 12 cm + €17,90 verzending NL, 3,1k verkopen, 50 reviews, maten in één listing, gebruikslijstje, 30 dagen retour, cadeaubericht, productiepartner in Tunesië.
