@@ -233,3 +233,4 @@ Laatst bijgewerkt: 17 oktober 2026. Alles hieronder is gecontroleerd en in orde.
 - Totaal ~€70 Meta + €20 Zeely sinds 29 nov. Opbrengst: ~1.300 bereik, ~45 bezoekers via FB/IG, 1 winkelwagen, 0 verkopen. Etsy Ads werkt beter (nov: $102, 5 verkopen).
 - Besluit: Meta-advertenties stoppen tot na de feestdagen, automatisch opwaarderen uitzetten, Zeely opzeggen vóór 10 dec. Gratis Instagram-posts mogen doorgaan. In januari eventueel opnieuw, met plan en meer reviews.
 - 7 dec: kortingscodes voor klant Soumaya Abali: SOUMAYA80 (80% op serveerplank olijfhout 35x20) + SOUMAYAGRATIS (gratis verzending), elk 1x, alleen voor haar, combineerbaar.
+- 7 dec: nieuw live thema "Oudhloft - reviews op homepage" (210986828116): Judge.me-carrousel "Wat klanten zeggen" op homepage onder cadeausets, kop NL, voorbeeldreviews uit, sterren op productkaartjes. Oude thema 210246795604 bewaard.
