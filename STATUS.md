@@ -240,3 +240,5 @@ Laatst bijgewerkt: 17 oktober 2026. Alles hieronder is gecontroleerd en in orde.
 - PostNL-factuur van 1 dec: invoerrechten €16,80 (3 pakketten). Nog niet gefactureerd: invoerrechten €9,16 (29 nov), label Zwitserland €24,57 (26 nov).
 - Kosten buiten de EU: label €17-25 + invoerrechten €2,50-9. Advies: op Etsy verzendkosten VS/CH/UK minimaal €25, of niet meer daarheen verzenden. Amerikaanse adressen altijd met staat en in VS-volgorde.
 - Capsulesealer PP 31,5 werkt niet (met en zonder washer); leverancier gemaild voor vervanging of terugbetaling.
+- PostNL-kosten VS (uit facturen): brievenbuspakje 100-200 g €6,05 + T&T €2; 200-350 g €8,80 + €2; pakje 250-500 g €17 + €2; 500-1000 g €18,30 + €2. Invoerrechten €2,58-9,16 per pakket, achteraf. Advies: kleine bestellingen als brievenbuspakje (max. maten nog checken in Mijn PostNL). Douaneformulier: land van oorsprong Marokko, Engelse omschrijving met houtsoort, HS 4419900000.
+- VS-bestelling (eerste, retour): totaal PostNL €10,63. Vervangend pakket voor de andere VS-klant (lepels): USPS verwacht levering 10 dec; 11 dec checken.
