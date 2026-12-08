@@ -234,3 +234,9 @@ Laatst bijgewerkt: 17 oktober 2026. Alles hieronder is gecontroleerd en in orde.
 - Besluit: Meta-advertenties stoppen tot na de feestdagen, automatisch opwaarderen uitzetten, Zeely opzeggen vóór 10 dec. Gratis Instagram-posts mogen doorgaan. In januari eventueel opnieuw, met plan en meer reviews.
 - 7 dec: kortingscodes voor klant Soumaya Abali: SOUMAYA80 (80% op serveerplank olijfhout 35x20) + SOUMAYAGRATIS (gratis verzending), elk 1x, alleen voor haar, combineerbaar.
 - 7 dec: nieuw live thema "Oudhloft - reviews op homepage" (210986828116): Judge.me-carrousel "Wat klanten zeggen" op homepage onder cadeausets, kop NL, voorbeeldreviews uit, sterren op productkaartjes. Oude thema 210246795604 bewaard.
+
+## 8 dec: verzending buiten de EU
+- Etsy-bestelling naar de VS (€32,42): bezorging mislukt op 30 nov door adresformaat (staat ontbrak), pakket op 7 dec terug bij afzender. Kosten: invoerrechten €2,58 + label ~€19. Retourkosten nog niet gezien; volgende PostNL-factuur checken. Advies: terugbetalen of laten bijbetalen.
+- PostNL-factuur van 1 dec: invoerrechten €16,80 (3 pakketten). Nog niet gefactureerd: invoerrechten €9,16 (29 nov), label Zwitserland €24,57 (26 nov).
+- Kosten buiten de EU: label €17-25 + invoerrechten €2,50-9. Advies: op Etsy verzendkosten VS/CH/UK minimaal €25, of niet meer daarheen verzenden. Amerikaanse adressen altijd met staat en in VS-volgorde.
+- Capsulesealer PP 31,5 werkt niet (met en zonder washer); leverancier gemaild voor vervanging of terugbetaling.
