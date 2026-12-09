@@ -246,3 +246,8 @@ Laatst bijgewerkt: 17 oktober 2026. Alles hieronder is gecontroleerd en in orde.
 ## 9 dec 2026 – Zeely opgezegd
 - Growth-abonnement staat op "Canceled". Gratis tot 12 jan 2027, daarna geen kosten meer.
 - Nog 878 punten (778 plan + 100 extra). Gebruiken voor sfeerfoto's vóór 12 jan en alles downloaden.
+
+## 9 dec 2026 – Google Shopping + markt DE/FR
+- Google & YouTube: alle 62 actieve producten gepubliceerd. Google-zoekverkeer 25 nov–9 dec: 10 sessies, 0 verkopen. Goedkeuring zelf checken in de app (tab Producten).
+- Nieuwe markt "Duitsland & Frankrijk" (handle de-fr) actief, euro, zelfde prijzen. Verzending via EU-zone €12,95.
+- Talen: alleen NL live. FR staat er (niet gepubliceerd), DE nog toevoegen. Vertalen via Translate & Adapt.
