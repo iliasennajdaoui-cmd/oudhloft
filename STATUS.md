@@ -242,3 +242,7 @@ Laatst bijgewerkt: 17 oktober 2026. Alles hieronder is gecontroleerd en in orde.
 - Capsulesealer PP 31,5 werkt niet (met en zonder washer); leverancier gemaild voor vervanging of terugbetaling.
 - PostNL-kosten VS (uit facturen): brievenbuspakje 100-200 g €6,05 + T&T €2; 200-350 g €8,80 + €2; pakje 250-500 g €17 + €2; 500-1000 g €18,30 + €2. Invoerrechten €2,58-9,16 per pakket, achteraf. Advies: kleine bestellingen als brievenbuspakje (max. maten nog checken in Mijn PostNL). Douaneformulier: land van oorsprong Marokko, Engelse omschrijving met houtsoort, HS 4419900000.
 - VS-bestelling (eerste, retour): totaal PostNL €10,63. Vervangend pakket voor de andere VS-klant (lepels): USPS verwacht levering 10 dec; 11 dec checken.
+
+## 9 dec 2026 – Zeely opgezegd
+- Growth-abonnement staat op "Canceled". Gratis tot 12 jan 2027, daarna geen kosten meer.
+- Nog 878 punten (778 plan + 100 extra). Gebruiken voor sfeerfoto's vóór 12 jan en alles downloaden.
