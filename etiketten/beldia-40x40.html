@@ -1,0 +1,53 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cinzel:wght@700;900&display=block" rel="stylesheet">
+<style>
+html,body{margin:0;padding:0;background:#fff}
+body{width:40mm;height:40mm;overflow:hidden}
+.l{position:relative;width:40mm;height:40mm;color:#000;font-family:Cinzel,serif;text-align:center}
+svg{position:absolute}
+.brand{position:absolute;top:5.4mm;width:100%;font-family:'Great Vibes',cursive;font-size:9.6mm;line-height:1;-webkit-text-stroke:.22mm #000}
+.cat{position:absolute;top:16.2mm;width:100%;font-size:3.1mm;font-weight:900;letter-spacing:.08mm;line-height:1}
+.cp{position:absolute;top:20.1mm;width:100%;font-size:1.6mm;font-weight:700;letter-spacing:.03mm;line-height:1}
+.row{position:absolute;top:32.2mm;width:100%;display:flex;justify-content:center;align-items:center;gap:2.2mm}
+.pill{height:3.7mm;padding:0 2.2mm;background:#000;color:#fff;border-radius:1.9mm;font-size:1.95mm;font-weight:900;line-height:3.8mm;letter-spacing:.15mm}
+.vol{font-size:3.6mm;font-weight:900;letter-spacing:.2mm;line-height:1}
+</style></head><body><div class="l">
+<svg viewBox="0 0 40 40" width="40mm" height="40mm" style="inset:0">
+ <rect x="1.4" y="1.4" width="37.2" height="37.2" rx="3.2" fill="none" stroke="#000" stroke-width=".5"/>
+ <rect x="2.6" y="2.6" width="34.8" height="34.8" rx="2.3" fill="none" stroke="#000" stroke-width=".18"/>
+ <g transform="translate(20 5.5) scale(.6)" fill="#000">
+  <path d="M0 0 C-1 -1.6 -1 -3 0 -4 C1 -3 1 -1.6 0 0Z"/>
+  <path d="M0 0 C-1.5 -.4 -3 -1.4 -3.6 -2.8 C-2 -2.8 -.8 -1.8 0 0Z"/>
+  <path d="M0 0 C1.5 -.4 3 -1.4 3.6 -2.8 C2 -2.8 .8 -1.8 0 0Z"/>
+ </g>
+ <g transform="translate(0 15)">
+  <line x1="8" y1="0" x2="17.6" y2="0" stroke="#000" stroke-width=".2"/>
+  <line x1="22.4" y1="0" x2="32" y2="0" stroke="#000" stroke-width=".2"/>
+  <path d="M18.3 0 L19.3 -.6 L20.3 0 L19.3 .6Z M19.7 0 L20.7 -.6 L21.7 0 L20.7 .6Z" fill="#000"/>
+ </g>
+ <g transform="translate(8.8 22.1) scale(.66)">
+  <path d="M1 7 Q17 3 33 6" fill="none" stroke="#000" stroke-width=".55" stroke-linecap="round"/>
+  <g fill="#000">
+   <path d="M6 5.9 C6.5 3.5 8.5 2 10.5 1.8 C10 4 8.2 5.6 6 5.9Z"/>
+   <path d="M12 5 C12.8 2.6 14.8 1.2 16.8 1.2 C16.1 3.4 14.2 4.8 12 5Z"/>
+   <path d="M18 4.7 C19 2.4 21 1.1 23 1.2 C22.2 3.4 20.2 4.7 18 4.7Z"/>
+   <path d="M24 4.9 C25.1 2.7 27.2 1.5 29.2 1.7 C28.3 3.9 26.2 5 24 4.9Z"/>
+   <path d="M28 5.6 C29.4 4.2 31.3 3.8 33 4.3 C31.8 5.6 29.8 6 28 5.6Z"/>
+   <path d="M3 6.6 C3.8 8.4 5.6 9.4 7.4 9.3 C6.6 7.6 4.8 6.6 3 6.6Z"/>
+   <path d="M26 5.9 C26.6 7.7 28.2 8.8 30 8.8 C29.3 7.1 27.7 6 26 5.9Z"/>
+  </g>
+  <g id="olives"></g>
+ </g>
+</svg>
+<div class="brand">Beldia</div>
+<div class="cat">PURE OLIJFOLIE</div>
+<div class="cp" id="cp"></div>
+<div class="row"><div class="pill">UIT MAROKKO</div><div class="vol">1 L</div></div>
+</div>
+<script>
+const q=new URLSearchParams(location.search),mild=q.get('v')==='mild';
+document.getElementById('cp').textContent='KOUD GEPERST · '+(mild?'MILD':'VOL')+' VAN SMAAK';
+const three=`<g fill="#000" stroke="#fff" stroke-width=".3"><ellipse cx="12.5" cy="9.8" rx="2.3" ry="2.9" transform="rotate(-12 12.5 9.8)"/><ellipse cx="17.6" cy="9.6" rx="2.3" ry="2.9" transform="rotate(6 17.6 9.6)"/><ellipse cx="22.6" cy="9.4" rx="2.3" ry="2.9" transform="rotate(-8 22.6 9.4)"/></g><g fill="#fff"><ellipse cx="11.8" cy="8.8" rx=".5" ry=".85" transform="rotate(-20 11.8 8.8)"/><ellipse cx="16.9" cy="8.6" rx=".5" ry=".85"/><ellipse cx="21.9" cy="8.4" rx=".5" ry=".85" transform="rotate(-15 21.9 8.4)"/></g><g stroke="#000" stroke-width=".35"><line x1="12.6" y1="6.2" x2="12.9" y2="5"/><line x1="17.4" y1="6" x2="17.4" y2="4.6"/><line x1="22.7" y1="5.8" x2="22.5" y2="4.6"/></g>`;
+const two=`<g fill="#000" stroke="#fff" stroke-width=".3"><ellipse cx="12.8" cy="10" rx="2.3" ry="2.9" transform="rotate(-18 12.8 10)"/><ellipse cx="21.4" cy="9.2" rx="2.3" ry="2.9" transform="rotate(14 21.4 9.2)"/></g><g fill="#fff"><ellipse cx="12" cy="9.2" rx=".4" ry=".75" transform="rotate(-25 12 9.2)"/><ellipse cx="22.3" cy="8.4" rx=".4" ry=".75" transform="rotate(20 22.3 8.4)"/></g><g stroke="#000" stroke-width=".35"><line x1="13.6" y1="7.3" x2="13.2" y2="5"/><line x1="20.8" y1="6.4" x2="21" y2="4.7"/></g>`;
+document.getElementById('olives').innerHTML=mild?two:three;
+</script></body></html>
