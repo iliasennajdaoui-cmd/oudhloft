@@ -266,3 +266,9 @@ Laatst bijgewerkt: 17 oktober 2026. Alles hieronder is gecontroleerd en in orde.
 - Producttypes FR: Ustensiles de cuisine, Pièces spéciales, Bols, Plats, Assiettes, Planches de service, Coffrets cadeaux.
 - Nog open: beleidsteksten (retour, verzending, privacy) DE/FR vertalen; Duitse Widerrufsbelehrung en Franse rétractation-tekst checken. Pas daarna Duits en Frans publiceren en aan markt "Duitsland & Frankrijk" koppelen.
 - Let op: Translate & Adapt auto-sync NIET aanzetten voor Duits en Frans.
+
+## 9 dec 2026 – Beleidsteksten DE/FR
+- Alle 6 beleidsteksten (privacy, retour, juridische info, algemene voorwaarden, contactgegevens, verzending) vertaald naar Duits (du) en Frans (vous).
+- Retourbeleid DE/FR bevat het officiële EU-modelformulier voor herroeping (Muster-Widerrufsformular / modèle de formulaire de rétractation).
+- In DE/FR-versies van verzendbeleid en AV art. 8 staat levering naar DE/FR met €12,95 (zoals in verzendinstellingen, zone EU). GEEN levertijd voor DE/FR genoemd: onbekend.
+- Nog open: (1) Nederlandse bronteksten zeggen nog "We leveren in Nederland en België" (verzendbeleid + AV art. 8): aanpassen als DE/FR live gaat. (2) Levertijd DE/FR opvragen bij PostNL en toevoegen. (3) Daarna DE en FR publiceren en koppelen aan markt "Duitsland & Frankrijk". Juridische check door een expert blijft aan te raden.
