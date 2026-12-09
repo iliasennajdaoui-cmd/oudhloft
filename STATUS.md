@@ -251,3 +251,10 @@ Laatst bijgewerkt: 17 oktober 2026. Alles hieronder is gecontroleerd en in orde.
 - Google & YouTube: alle 62 actieve producten gepubliceerd. Google-zoekverkeer 25 nov–9 dec: 10 sessies, 0 verkopen. Goedkeuring zelf checken in de app (tab Producten).
 - Nieuwe markt "Duitsland & Frankrijk" (handle de-fr) actief, euro, zelfde prijzen. Verzending via EU-zone €12,95.
 - Talen: alleen NL live. FR staat er (niet gepubliceerd), DE nog toevoegen. Vertalen via Translate & Adapt.
+
+## 9 dec 2026 – Duitse vertaling nagelopen
+- Alle 62 actieve producten, 15 collecties, homepage, productpagina-tabs, footer, aankondigingsbalk en contactpagina in het Duits gecorrigeerd (Translate & Adapt-vertaling was op veel punten fout).
+- Grootste fouten die eruit zijn: jeneverhout als "Gin"/"Genießenholz"/"Mahagoni", bord als "Brett", kop als "Kopf", boekhouder als "Buchhalter", knoesten als "Quasten", "Reibe" (rasp) voor kom, "Kostenloser Versand ab 20/50 €" in alle Google-teksten.
+- Overal "du", korte zinnen, geen gratis-verzendclaim voor DE. Aankondigingsbalk DE: "Handgemacht in Marokko · Vor 16:00 Uhr bestellt, heute verschickt". Verzendtab noemt €12,95 naar DE/FR.
+- Nog open: Frans vertalen + nalopen; beleidsteksten (retour, verzending, privacy) zijn nog niet vertaald; Duitse Widerrufsbelehrung checken. Pas daarna Duits en Frans publiceren en aan markt "Duitsland & Frankrijk" koppelen.
+- Let op: Translate & Adapt auto-sync NIET aanzetten voor Duits, anders overschrijft de app de verbeteringen.
