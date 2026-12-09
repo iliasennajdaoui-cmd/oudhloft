@@ -89,3 +89,10 @@ CHECK rond 15 dec: Etsy Statistieken > listing > Zoektermen. Komen de nieuwe woo
 - Productiepartner toegevoegd: Othman, houtbewerker, Tangier, Morocco. Zichtbaar voor kopers. Rol eigenaar: idee, samen met zelfstandige ontwerpers uitwerken. Rol partner: voltooid product, Oudhloft doet branding en verpakking.
 - Nog doen: Othman koppelen aan alle listings, cadeaubericht aanzetten, retour 30 dagen, kommen olijfhout samenvoegen (13 cm voet/plat + 17 cm in één listing, hoogte van de 17 cm nog invullen), NL-vertaling toevoegen, oude 13 cm-listing deactiveren.
 - Concurrent HandmadeOlivenholz (DE): €19,90 kom 12 cm + €17,90 verzending NL, 3,1k verkopen, 50 reviews, maten in één listing, gebruikslijstje, 30 dagen retour, cadeaubericht, productiepartner in Tunesië.
+
+## 9 dec: Etsy-statistieken 3-9 dec
+- 318 bezoeken, 3 bestellingen, €110,48 omzet, conversie 0,9% (week ervoor: 281 bezoeken, 0 bestellingen).
+- Verkocht: kom olijfhout 17 cm (€32,99), serveerplank olijfhout met handvat (€49,49), derde bestelling ~€28 (product onbekend).
+- Bronnen: Etsy Ads 69, Etsy marketing/SEO 76, Etsy app 68, direct 46, Etsy-zoeken 29, social 6.
+- 0 recensies, 8 verlaten winkelwagens (€339), 16 shoppers hebben 49 items als favoriet.
+- Open: Shopify-voorraad stond op 9 dec nog op kom 17 cm 5, serveerplank 4/5/5. Nagaan of de Etsy-verkopen zijn afgeboekt.
