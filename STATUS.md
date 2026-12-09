@@ -258,3 +258,11 @@ Laatst bijgewerkt: 17 oktober 2026. Alles hieronder is gecontroleerd en in orde.
 - Overal "du", korte zinnen, geen gratis-verzendclaim voor DE. Aankondigingsbalk DE: "Handgemacht in Marokko · Vor 16:00 Uhr bestellt, heute verschickt". Verzendtab noemt €12,95 naar DE/FR.
 - Nog open: Frans vertalen + nalopen; beleidsteksten (retour, verzending, privacy) zijn nog niet vertaald; Duitse Widerrufsbelehrung checken. Pas daarna Duits en Frans publiceren en aan markt "Duitsland & Frankrijk" koppelen.
 - Let op: Translate & Adapt auto-sync NIET aanzetten voor Duits, anders overschrijft de app de verbeteringen.
+
+## 9 dec 2026 – Franse vertaling nagelopen
+- Alle 62 actieve producten, 15 collecties, homepage, productpagina-tabs, footer, aankondigingsbalk en de pagina Zakelijk in het Frans gecorrigeerd (Translate & Adapt-vertaling). Contact en Over ons waren al goed.
+- Grootste fouten die eruit zijn: kop als "Tête" (hoofd), pollepel als "cuillère à soupe"/"Cuillères à poisson", schalen als "Échelles" (ladders), amandelhout als "amourette", bord als "Planche", vijzel als "Pilon … avec pilonnier", "papier de soie" i.p.v. houtwol, "Livraison gratuite à partir de 20/50 €" in alle Google-teksten en in de sets.
+- Overal "vous" (gebruikelijk in Franse webshops), "Ne passe pas au lave-vaisselle", geen gratis-verzendclaim voor FR. Aankondigingsbalk FR: "Fait main au Maroc · Commandé avant 16 h, expédié le jour même". Verzendtab noemt €12,95 naar FR/DE.
+- Producttypes FR: Ustensiles de cuisine, Pièces spéciales, Bols, Plats, Assiettes, Planches de service, Coffrets cadeaux.
+- Nog open: beleidsteksten (retour, verzending, privacy) DE/FR vertalen; Duitse Widerrufsbelehrung en Franse rétractation-tekst checken. Pas daarna Duits en Frans publiceren en aan markt "Duitsland & Frankrijk" koppelen.
+- Let op: Translate & Adapt auto-sync NIET aanzetten voor Duits en Frans.
