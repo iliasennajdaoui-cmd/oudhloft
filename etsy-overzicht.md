@@ -96,3 +96,4 @@ CHECK rond 15 dec: Etsy Statistieken > listing > Zoektermen. Komen de nieuwe woo
 - Bronnen: Etsy Ads 69, Etsy marketing/SEO 76, Etsy app 68, direct 46, Etsy-zoeken 29, social 6.
 - 0 recensies, 8 verlaten winkelwagens (€339), 16 shoppers hebben 49 items als favoriet.
 - Open: Shopify-voorraad stond op 9 dec nog op kom 17 cm 5, serveerplank 4/5/5. Nagaan of de Etsy-verkopen zijn afgeboekt.
+- 10 dec (stats 4-10 dec): 319 bezoeken, 3 bestellingen, €110,48, 9 verlaten winkelwagens (€356), 0 recensies. Webshop-bestelling #1006 (winnaar winactie) bevat walnoten bord ondiep, serveerplank jeneverhout, honinglepel, ontbijtset jeneverhout: Etsy-voorraad hiervan nog verlagen.
