@@ -276,3 +276,9 @@ Laatst bijgewerkt: 17 oktober 2026. Alles hieronder is gecontroleerd en in orde.
 - Update 9 dec: Duits gepubliceerd en (met Frans) als taal aan oudhloft.nl gekoppeld. Levertijd volgens PostNL-site: DE meestal 2-3 werkdagen, FR 2-4 werkdagen; toegevoegd aan verzendtab productpagina DE/FR. NL-beleid (typo + levertijdregel) moet eigenaar zelf aanpassen (geen write_legal_policies-rechten), daarna DE/FR-beleid opnieuw registreren.
 - Update 9 dec: eigenaar heeft NL-beleid aangepast (levertijd DE/FR in verzendbeleid). DE/FR-vertalingen van verzendbeleid en voorwaarden opnieuw geregistreerd met de nieuwe digest; verzendbeleid DE/FR noemt nu levertijd DE 2–3 / FR 2–4 werkdagen (bron PostNL). Alle beleidsvertalingen zijn weer actueel.
 - Update 9 dec: taalkeuze (NL/DE/FR) in de header aangezet op het live thema (reviews op homepage), na akkoord eigenaar live gezet.
+
+## 10 dec 2026 – Beldia-etiketten (map etiketten/)
+- Voor goudlabel 50x80 en zwart label 40x40 (Niimbot M3), elk vol (3 olijven) en mild (2 olijven), in 1 / 0,75 / 0,5 / 0,25 L. Achteretiket 30x30: Beldia, olijfras Picholine, geperst op 07-11-2026, koel en donker bewaren.
+- Teksten "Pure olijfolie" en "Koud geperst" op verzoek eigenaar, ondanks mijn waarschuwing (EU-categorie + labtest nodig). Versie zonder claims: beldia-etiket-zonder-claims.html.
+- Open: labtest/analyserapport, THT en partijnummer (verplicht), naam+adres verkoper op fles, ras Picholine laten bevestigen door leverancier, testprint.
+- Etsy: boekhouder jeneverhout verkocht naar DE (9 dec); Shopify-voorraad stond nog op 1, eigenaar wilde niet laten aanpassen.
