@@ -11,13 +11,19 @@ const leaf = (x, y, rot, s, fill, vein) => `
   </g>`;
 
 function branch(cx, cy, color) {
-  let s = `<line x1="${cx - 190}" y1="${cy}" x2="${cx + 190}" y2="${cy}" stroke="${color}" stroke-width="7" stroke-linecap="round"/>`;
-  for (let i = 0; i < 7; i++) {
-    const x = cx - 150 + i * 50;
-    s += `<g transform="translate(${x},${cy})">
-      <path d="M0,0 C8,-10 26,-26 40,-30 C34,-16 18,-4 0,0 Z" fill="${color}"/>
-      <path d="M0,0 C8,10 26,26 40,30 C34,16 18,4 0,0 Z" fill="${color}"/></g>`;
-  }
+  const P0=[cx-215, cy+14], P1=[cx, cy-26], P2=[cx+215, cy+6];
+  const q=(t)=>[ (1-t)**2*P0[0]+2*(1-t)*t*P1[0]+t*t*P2[0], (1-t)**2*P0[1]+2*(1-t)*t*P1[1]+t*t*P2[1] ];
+  const ang=(t)=>{const dx=2*(1-t)*(P1[0]-P0[0])+2*t*(P2[0]-P1[0]); const dy=2*(1-t)*(P1[1]-P0[1])+2*t*(P2[1]-P1[1]); return Math.atan2(dy,dx)*180/Math.PI;};
+  const lf=(t,side,len)=>{const [x,y]=q(t); const a=ang(t)+side*32; const w=len*0.085;
+    return `<g transform="translate(${x},${y}) rotate(${a})"><path d="M0,0 C${len*0.25},${-w} ${len*0.7},${-w} ${len},0 C${len*0.7},${w} ${len*0.25},${w} 0,0 Z" fill="${color}"/></g>`;};
+  let s=`<path d="M${P0} Q${P1} ${P2}" stroke="${color}" stroke-width="6" fill="none" stroke-linecap="round"/>`;
+  const leaves=[[0.06,-1,70],[0.14,1,82],[0.23,-1,92],[0.33,1,96],[0.44,-1,98],[0.56,1,96],[0.67,-1,92],[0.77,1,84],[0.87,-1,74],[0.95,1,60]];
+  for(const [t,sd,l] of leaves) s+=lf(t,sd,l);
+  // tip leaf
+  const [tx,ty]=q(1); s+=`<g transform="translate(${tx},${ty}) rotate(${ang(1)})"><path d="M0,0 C12,-9 34,-9 52,0 C34,9 12,9 0,0 Z" fill="${color}"/></g>`;
+  // olives
+  for(const [t,sd] of [[0.30,-1],[0.52,1],[0.74,-1]]){const [x,y]=q(t); const a=ang(t)+sd*90; const r=a*Math.PI/180; const ox=x+Math.cos(r)*20, oy=y+Math.sin(r)*20;
+    s+=`<line x1="${x}" y1="${y}" x2="${ox}" y2="${oy}" stroke="${color}" stroke-width="4"/><ellipse cx="${ox+Math.cos(r)*14}" cy="${oy+Math.sin(r)*14}" rx="13" ry="18" transform="rotate(${a-90} ${ox+Math.cos(r)*14} ${oy+Math.sin(r)*14})" fill="${color}"/>`;}
   return s;
 }
 
@@ -57,7 +63,7 @@ function svg(v) {
   ${leaf(1205, 860, 30, 0.95, leafFill, vein)}
   ${leaf(1190, 870, 68, 0.75, leafFill, vein)}
   <g>
-    ${branch(800, 395, ink)}
+    ${branch(800, 392, ink)}
     <text x="800" y="680" text-anchor="middle" font-family="Cookie" font-size="330" fill="${ink}">Beldia</text>
     <line x1="590" y1="745" x2="1010" y2="745" stroke="${ink}" stroke-width="6"/>
     <text x="800" y="820" text-anchor="middle" font-family="Corm" font-weight="600" font-size="50" letter-spacing="6" fill="${ink}">OLIJFOLIE · UIT MAROKKO</text>
