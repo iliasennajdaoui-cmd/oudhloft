@@ -40,7 +40,7 @@ function svg(v) {
   ${branch(800, 235, ink)}
   <text x="800" y="560" text-anchor="middle" font-family="Cookie" font-size="360" fill="${ink}">Beldia</text>
   <line x1="640" y1="625" x2="960" y2="625" stroke="${ink}" stroke-width="5"/>
-  <text x="800" y="705" text-anchor="middle" font-family="Corm" font-weight="600" font-size="46" letter-spacing="10" fill="${ink}">OLIJFOLIE · OUEZZANE, MAROKKO</text>
+  <text x="800" y="705" text-anchor="middle" font-family="Corm" font-weight="600" font-size="46" letter-spacing="10" fill="${ink}">OLIJFOLIE · UIT MAROKKO</text>
 </svg>`;
 }
 
