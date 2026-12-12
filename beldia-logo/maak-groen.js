@@ -50,7 +50,6 @@ function svg() {
   <!-- dark oval -->
   <ellipse cx="800" cy="640" rx="552" ry="296" fill="url(#oval)"/>
   <!-- stitch -->
-  <ellipse cx="800" cy="640" rx="520" ry="266" fill="none" stroke="#7cc443" stroke-opacity="0.85" stroke-width="3" stroke-dasharray="16 12"/>
   <!-- faint Moroccan star -->
   <g transform="translate(900,590) scale(1.55)" opacity="0.13">
     <path d="M0,-120 L28,-38 L114,-37 L45,14 L71,97 L0,47 L-71,97 L-45,14 L-114,-37 L-28,-38 Z" fill="none" stroke="#7cc443" stroke-width="10" stroke-linejoin="round"/></g>
