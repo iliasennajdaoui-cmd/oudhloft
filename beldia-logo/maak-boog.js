@@ -26,8 +26,8 @@ function sprig(sx, sy, d, ink, bg) {
     const [x, y] = q(t), a = (ang(t) + 90 * side * d) * Math.PI / 180;
     const ox = x + Math.cos(a) * 34, oy = y + Math.sin(a) * 34;
     s += `<path d="M${x},${y} Q${x + Math.cos(a) * 18 + 6},${y + Math.sin(a) * 18} ${ox},${oy}" stroke="${ink}" stroke-width="4" fill="none"/>
-      <ellipse cx="${ox}" cy="${oy + 20}" rx="17" ry="23" fill="${ink}"/>
-      <ellipse cx="${ox - 6}" cy="${oy + 12}" rx="5" ry="8" fill="${bg}" fill-opacity="0.45"/>`;
+      <ellipse cx="${ox}" cy="${oy + 20}" rx="17" ry="23" fill="url(#olijf)"/>
+      <ellipse cx="${ox - 6}" cy="${oy + 12}" rx="5" ry="8" fill="#ffffff" fill-opacity="0.35"/>`;
   }
   return s;
 }
@@ -46,7 +46,7 @@ function svg(v, bgcol) {
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">
   <defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="250" y1="150" x2="1150" y2="1550">
     <stop offset="0" stop-color="#b8902f"/><stop offset="0.4" stop-color="#f1d77e"/>
-    <stop offset="0.65" stop-color="#d4ab4c"/><stop offset="1" stop-color="#a98128"/></linearGradient></defs>
+    <stop offset="0.65" stop-color="#d4ab4c"/><stop offset="1" stop-color="#a98128"/></linearGradient><radialGradient id="olijf" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#8a9a45"/><stop offset="0.6" stop-color="#4f5f22"/><stop offset="1" stop-color="#2f3a12"/></radialGradient></defs>
   <path d="${arch(0)}" fill="none" stroke="${ink}" stroke-width="9"/>
   <path d="${arch(24)}" fill="none" stroke="${ink}" stroke-width="3"/>
   ${star(cx, 330, 26, ink)}
