@@ -17,6 +17,29 @@ const olive = (x, y, a) => `<g transform="translate(${x},${y}) rotate(${a})">
   <ellipse cx="0" cy="52" rx="22" ry="30" fill="url(#olive)"/>
   <ellipse cx="-7" cy="40" rx="6" ry="10" fill="#fff" fill-opacity="0.35"/></g>`;
 
+
+function moroccoStar(cx, cy, R) {
+  const P = [...Array(5)].map((_, k) => { const t = (-90 + 72 * k) * Math.PI / 180; return [cx + R * Math.cos(t), cy + R * Math.sin(t)]; });
+  const order = [0, 2, 4, 1, 3];
+  const segs = order.map((v, i) => [P[v], P[order[(i + 1) % 5]]]);
+  const inter = (a, b) => { const [p, p2] = a, [q, q2] = b; const r = [p2[0]-p[0], p2[1]-p[1]], s = [q2[0]-q[0], q2[1]-q[1]];
+    const d = r[0]*s[1]-r[1]*s[0]; if (Math.abs(d) < 1e-9) return null;
+    const t = ((q[0]-p[0])*s[1]-(q[1]-p[1])*s[0])/d, u = ((q[0]-p[0])*r[1]-(q[1]-p[1])*r[0])/d;
+    return (t > 0.01 && t < 0.99 && u > 0.01 && u < 0.99) ? t : null; };
+  const band = (x1, y1, x2, y2) => `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#102a1c" stroke-width="30" stroke-linecap="butt"/>
+    <line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#2f9a3c" stroke-width="16" stroke-linecap="round"/>`;
+  let base = '', over = '';
+  segs.forEach(([p, q]) => base += `<line x1="${p[0]}" y1="${p[1]}" x2="${q[0]}" y2="${q[1]}" stroke="#2f9a3c" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>`);
+  segs.forEach((sg, i) => {
+    const ts = segs.map((o, j) => j === i ? null : inter(sg, o)).filter(t => t !== null).sort((x, y) => x - y);
+    const t = ts[0]; if (t === undefined) return;
+    const L = Math.hypot(sg[1][0]-sg[0][0], sg[1][1]-sg[0][1]); const d = 34 / L;
+    const f = tt => [sg[0][0] + (sg[1][0]-sg[0][0]) * tt, sg[0][1] + (sg[1][1]-sg[0][1]) * tt];
+    const A = f(t - d), B = f(t + d); over += band(A[0], A[1], B[0], B[1]);
+  });
+  return `<g opacity="0.28">${base}${over}</g>`;
+}
+
 function svg() {
   return `
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">
@@ -50,9 +73,8 @@ function svg() {
   <!-- dark oval -->
   <ellipse cx="800" cy="640" rx="552" ry="296" fill="url(#oval)"/>
   <!-- stitch -->
-  <!-- faint Moroccan star -->
-  <g transform="translate(900,590) scale(1.55)" opacity="0.13">
-    <path d="M0,-120 L28,-38 L114,-37 L45,14 L71,97 L0,47 L-71,97 L-45,14 L-114,-37 L-28,-38 Z" fill="none" stroke="#7cc443" stroke-width="10" stroke-linejoin="round"/></g>
+  <!-- Moroccan star (interlaced pentagram) -->
+  ${moroccoStar(905, 600, 190)}
   <!-- name -->
   <text x="790" y="700" text-anchor="middle" font-family="Cookie" font-size="330" fill="#ffffff">Beldia</text>
   <text x="845" y="800" text-anchor="middle" font-family="Cookie" font-size="72" fill="url(#gold)">Natural products from Morocco</text>
