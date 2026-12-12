@@ -1,0 +1,33 @@
+<html><head><style>
+@font-face{font-family:Cookie;src:url(cookie.woff)}
+@font-face{font-family:Corm;src:url(corm.woff);font-weight:600}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;background:radial-gradient(ellipse at 50% 30%,#14241a 0%,#070b08 60%,#000 100%);color:#fff;overflow:hidden;position:relative;font-family:Corm;font-variant-numeric:lining-nums}
+.logo{position:absolute;top:40px;left:50%;transform:translateX(-50%);width:600px}
+.foto{position:absolute;top:420px;left:0;width:1080px;height:810px;background:url(flessen.jpg) center/cover;
+ -webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 90px,#000 700px,transparent 810px)}
+.gold{background:linear-gradient(180deg,#f6e3a1 0%,#d9b25a 45%,#a8791f 80%,#e4c675 100%);-webkit-background-clip:text;color:transparent}
+.kop{position:absolute;width:100%;text-align:center;font-weight:600;letter-spacing:14px;font-size:40px}
+.lijn{position:absolute;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:18px}
+.lijn i{display:block;width:180px;height:2px;background:linear-gradient(90deg,transparent,#c9a24a)}
+.lijn i.r{background:linear-gradient(270deg,transparent,#c9a24a)}
+.lijn b{width:12px;height:12px;background:#c9a24a;transform:rotate(45deg)}
+.prijzen{position:absolute;top:1360px;left:90px;right:90px;display:flex;justify-content:space-between}
+.p{width:270px;text-align:center;border:2px solid rgba(201,162,74,.55);border-radius:18px;padding:26px 0 22px;background:rgba(255,255,255,.03)}
+.p .m{font-size:46px;letter-spacing:4px;color:#e9e2cf}
+.p .e{font-size:110px;line-height:1.05}
+.smaken{position:absolute;top:1710px;width:100%;display:flex;justify-content:center;gap:70px;font-family:Cookie;font-size:80px}
+.dot{color:#2f9a3c;font-size:60px;align-self:center}
+</style></head><body>
+<img class="logo" src="logo-crop.png">
+<div class="foto"></div>
+<div class="kop gold" style="top:1255px">PRIJZEN</div>
+<div class="lijn" style="top:1320px"><i></i><b></b><i class="r"></i></div>
+<div class="prijzen">
+ <div class="p"><div class="m">1 L</div><div class="e gold">€15</div></div>
+ <div class="p"><div class="m">0,5 L</div><div class="e gold">€10</div></div>
+ <div class="p"><div class="m">0,25 L</div><div class="e gold">€8</div></div>
+</div>
+<div class="kop" style="top:1640px;font-size:34px;letter-spacing:10px;color:#e9e2cf">VERKRIJGBAAR IN TWEE SMAKEN</div>
+<div class="smaken"><span class="gold">Mild van smaak</span><span class="dot">◆</span><span class="gold">Vol van smaak</span></div>
+</body></html>
