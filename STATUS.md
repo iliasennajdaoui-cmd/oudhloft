@@ -44,3 +44,8 @@ Laatst bijgewerkt: 17 oktober 2026. Alles hieronder is gecontroleerd en in orde.
 ## Ankorstore
 - Winkel open sinds 16 okt, 13 producten. Groothandelsprijzen bewust zo gelaten.
 - Idee voor later: Engelse productnamen en meer producten (cadeausets, planken).
+
+## Verzending en aankondigingsbalk (bijgewerkt 14 dec 2026)
+- Live thema is nu "Oudhloft - reviews op homepage".
+- NL: €6,95, gratis vanaf €50. BE: €8,95, gratis vanaf €50. Overige EU (incl. DE en FR): €12,95, gratis vanaf €100.
+- Aankondigingsbalk: NL/EN "gratis vanaf €50 (NL en BE)", FR/DE "gratis vanaf €100". Geen "Marokko" meer in FR/DE.
